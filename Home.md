@@ -2,7 +2,7 @@ Welcome to the yelp_clone wiki!
 
 ## Design Docs
 
-[MPV List](https://github.com/rinayumiho/yelp_clone/wiki/MVP-List)
+[MVP List](https://github.com/rinayumiho/yelp_clone/wiki/MVP-List)
 
 [Backend Routes](https://github.com/rinayumiho/yelp_clone/wiki/Backend-Routes)
 
