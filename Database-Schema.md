@@ -12,6 +12,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+
 * index on `username, unique, true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -25,9 +26,10 @@
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-
-* author_id references `users`
+| `stars`      | enum  | not null                  |
+* `author_id` references `users`
 * index on `author_id`
+* `stars` in `[:1, :2, :3, :4, :5]`
 
 ## usefuls & funnys & cools
 
