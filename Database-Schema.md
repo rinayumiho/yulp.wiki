@@ -1,6 +1,14 @@
-Database Schema
-| 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|
-| 1 | 2 | 1 | 1 | 1 |
+Postgres Database Schema
 
-* hello world 
+users
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| username        | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session-token   | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
