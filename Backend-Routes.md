@@ -24,11 +24,11 @@
 
 ### `reviews`
 
-* `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
+* `GET /api/reviews` - return relevant reviews (filtered by `data`/`params`)
 
-* `GET /api/reviews/:id` - returns a review
+* `GET /api/reviews/:id` - return a review
 
-* `POST /api/users/user_id/reviews` - creates a review
+* `POST /api/users/user_id/reviews` - create a review
 
 * `PATCH /api/users/user_id/reviews/:id` - edit a review
 
@@ -36,7 +36,7 @@
 
 ### `tags` (usefuls/funnys/cools)
 
-* `POST /api/users/user_id/tags`- think the review is useful/funny/cool
+* `POST /api/users/user_id/tags`- tag the review useful/funny/cool
 
-* `DELETE /api/users/user_id/tags/:id` - revoke the useful/funny/cool for the review
+* `DELETE /api/users/user_id/tags/:id` - revoke the tag useful/funny/cool for the review
 
