@@ -2,12 +2,14 @@ Welcome to the yelp_clone wiki!
 
 ## Design Docs
 
-[MVP List](https://github.com/rinayumiho/yelp_clone/wiki/MVP-List)
+[Live Demo](https://github.com/rinayumiho/yelp_clone)
 
-[Backend Routes](https://github.com/rinayumiho/yelp_clone/wiki/Backend-Routes)
+* [MVP List](https://github.com/rinayumiho/yelp_clone/wiki/MVP-List)
 
-[Database Schema](https://github.com/rinayumiho/yelp_clone/wiki/Database-Schema)
+* [Backend Routes](https://github.com/rinayumiho/yelp_clone/wiki/Backend-Routes)
 
-[Frontend Routes and Components](https://github.com/rinayumiho/yelp_clone/wiki/Frontend-Routes-and-Components)
+* [Database Schema](https://github.com/rinayumiho/yelp_clone/wiki/Database-Schema)
 
-[Sample State](https://github.com/rinayumiho/yelp_clone/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/rinayumiho/yelp_clone/wiki/Frontend-Routes-and-Components)
+
+* [Sample State](https://github.com/rinayumiho/yelp_clone/wiki/Sample-State)
