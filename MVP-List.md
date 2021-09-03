@@ -20,14 +20,14 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 * The searching results can be shown in the refreshed page if users click the string in the searching suggestions or press enter
 * The searching results can be shown with their received reviews 
 
-**4. writes reviews (2 days)**
+**4. reviews (2 days)**
 
 * The logged in users can write, edit and delete reviews for their services and products
 * The logged in users can post photos with or without their reviews
 * The logged in users can see their recent reviews on their own page
 * The logged in users can view all their reviews
 
-**5. add tags (userful/funny/cool) (2 day)**
+**5. tags (userful/funny/cool) (2 day)**
 
 * The reviews show a separate tab of "Useful", "Funny" and "Cool" under it
 * The logged in users can thumbs-up those tags by clicking them
