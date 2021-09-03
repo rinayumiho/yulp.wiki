@@ -34,7 +34,7 @@
 
 * `DELETE /api/reviews/:id` - remove a review
 
-### `tags` (usefuls/funnys/cools)
+### `tags` (usefuls/funnys/cools, 3 routes seperately but share the same format)
 
 * `POST /api/tags`- tag the review useful/funny/cool
 
