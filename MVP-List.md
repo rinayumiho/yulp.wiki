@@ -28,13 +28,12 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 * The logged in users can see their recent reviews on their own page
 * The logged in users can view all their reviews
 
-**5. response to reviews (2 day)**
+**5. add tags (userful/funny/cool) (2 day)**
 
 * The reviews show a separate tab of "Useful", "Funny" and "Cool" under it
 * The logged in users can thumbs-up those tags by clicking them
 * The logged in users can revoke their thumbs-up by clicking them again
-* The author of the reviews can view how many thumbs-up in the tag
-* Users can view who liked a sip or reply through links on the sip's page
+* The users can view how many thumbs-up for userful/funny/cool in the tag
 
 **6. share & save (1 days)**
 
