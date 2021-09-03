@@ -28,15 +28,15 @@
 
 * `GET /api/reviews/:id` - return a review
 
-* `POST /api/users/user_id/reviews` - create a review
+* `POST /api/reviews` - create a review
 
-* `PATCH /api/users/user_id/reviews/:id` - edit a review
+* `PATCH /api/reviews/:id` - edit a review
 
-* `DELETE /api/users/user_id/reviews/:id` - remove a review
+* `DELETE /api/reviews/:id` - remove a review
 
 ### `tags` (usefuls/funnys/cools)
 
-* `POST /api/users/user_id/tags`- tag the review useful/funny/cool
+* `POST /api/tags`- tag the review useful/funny/cool
 
-* `DELETE /api/users/user_id/tags/:id` - revoke the tag useful/funny/cool for the review
+* `DELETE /api/tags/:id` - revoke the tag useful/funny/cool for the review
 
