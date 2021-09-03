@@ -19,7 +19,6 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 * The searching suggestions can be shown and the page will go to that location if it is clicked
 * The searching results can be shown in the refreshed page if users click the string in the searching suggestions or press enter
 * The searching results can be shown with their received reviews 
-* The locations of the searching results can be shown in the google map
 
 **4. writes reviews (2 days)**
 
