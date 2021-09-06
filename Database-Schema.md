@@ -9,8 +9,6 @@
 | website     | string    | not null              |
 | phone       | string    | not null              |
 | address     | string    | not null              |
-| longitude   | float     | not null, indexed     |
-| latitude    | float     | not null, indexed     |
 | create_at   | datetime  | not null              |
 | update_at   | datetime  | not null              |
 
