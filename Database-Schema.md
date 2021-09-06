@@ -1,6 +1,40 @@
 # Postgres Database Schema
 
-## users
+## `businesses`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, indexed     |
+| website     | string    | not null              |
+| phone       | string    | not null              |
+| address     | string    | not null              |
+| longitude   | float     | not null, indexed     |
+| latitude    | float     | not null, indexed     |
+| create_at   | datetime  | not null              |
+| update_at   | datetime  | not null              |
+
+* `business` has many `reviews`
+* `business` has one `business_hour`
+
+## `business_hours`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary key          |
+| business_id    | integer   | not null, indexed, foreign key |
+| monday_hour    | string    | not null                       |
+| tuesday_hour   | string    | not null                       |
+| wednesday_hour | string    | not null                       |
+| thirsday_hour  | string    | not null                       |
+| friday_hour    | string    | not null                       |
+| saturday_hour  | string    | not null                       |
+| sunday_hour    | string    | not null                       |
+
+* `business_hour` belongs_to a `business`
+* `business` has many `reviews`
+
+## `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -15,25 +49,27 @@
 | `updated_at`      | datetime  | not null                  |
 
 
-* index on `username, unique, true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+* `user` has many `reviews`
+* `user` has many `usefuls/funnys/cools`
 
-## reviews
+## `reviews`
 
 | column name | date type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | string    | not null                       |
-| `author_id`   | integer   | not null, indexed, foreign key |
+| `user_id`   | integer   | not null, indexed, foreign key |
+| `business_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 | `stars`      | integer  | not null                  |
-* `author_id` references `users`
-* index on `author_id`
+
+* `review` belongs to a `user`
+* `review` belongs to a `business`
+* `review` has many `usefuls/funnys/cools`
 * `stars` in `[1, 2, 3, 4, 5]`
 
-## usefuls & funnys & cools (3 tables seperately but share the same format)
+## `usefuls/funnys/cools` (3 tables seperately but share the same format)
 
 | column name | date type | details                        |
 |-------------|-----------|--------------------------------|
@@ -43,30 +79,19 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* `user_id` references `users`
-* `review_id` references `reviews`
-* index on `[:review_id, :user_id], unique: true`
+* `useful/funny/cool` belongs to a `review`
+* `useful/funny/cool` belongs to a `user`
 
-## restaurants
-
-| column name | date type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `name`     | string   | not null |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-## saves
+## `saves` (join table)
 
 | column name | date type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `saver_id`   | integer   | not null, indexed, foreign key |
-| `restaurant_id`   | integer   | not null, indexed, foreign key |
+| `user_id`   | integer   | not null, indexed, foreign key |
+| `business_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* `saver_id` references `users`
-* `restaurant_id` references `restaurants`
-* index on `saver_id`
-* index on `restaurant_id`
+
+* `save` belongs to a `user`
+* `save` belongs to a `business`
 
