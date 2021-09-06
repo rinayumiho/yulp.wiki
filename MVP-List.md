@@ -13,32 +13,31 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 * The Error messages will show on the page if users give invalid input when signing up or invalid id/password when signing in
 * The users cannot use certain features without logging in (unlimited number of reviews shown, writing reviews, posting photos)
 
-## **3. Search (2 days)**
+## **3. Business (2 days)**
+
+* The business page shows the business profile
+* The business page shows the picutures, open hours and rating/reviews
+
+## **4. Search (2 days)**
 
 * The users can search for restaurants or other services loctions by their key words in the names or locations
 * The searching suggestions can be shown and the page will go to that location if it is clicked
 * The searching results can be shown in the refreshed page if users click the string in the searching suggestions or press enter
 * The searching results can be shown with their received reviews 
 
-## **4. Reviews (2 days)**
+## **5. Reviews (2 days)**
 
 * The logged in users can write, edit and delete reviews for their services and products
 * The logged in users can post photos with or without their reviews
 * The logged in users can see their recent reviews on their own page
 * The logged in users can view all their reviews
 
-## **5. Tags (userful/funny/cool) (2 day)**
+## **6. Saves and Tags (userfuls/funnys/cools) (1 day)**
 
-* The reviews show a separate tab of "Useful", "Funny" and "Cool" under it
+* The logged in users can save the business to their bookmark
+* The logged in users can be redirected to the business page if they click their saved business in the bookmark
 * The logged in users can thumbs-up those tags by clicking them
 * The logged in users can revoke their thumbs-up by clicking them again
 * The users can view how many thumbs-up for userful/funny/cool in the tag
-
-## **6. Share & Save (1 days)**
-
-* The users can share the links of pages to social websites such as Facebook, twitter or other yelp users
-* The users can add notes to their shared links
-* The logged in users can save the locations to their bookmark
-* The logged in users can be redirected to the location page if they click their saved location in the bookmark
 
 ## **7. Production README (0.5 days)**
