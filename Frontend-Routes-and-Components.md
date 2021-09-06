@@ -5,14 +5,22 @@ Frontend Routes and Components
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/users/:userId`
-    * `ProfileComponent`
-    * `ReviewIndex`
-        * `ReviewIndexItem`
+
+* `/businesses/:id`
+    * `BusinessComponent`
+        * `Photos`
+        * `Address`
+        * `BusinessHour`
+        * `ReviewIndex`
+            * `ReviewIndexItem`
+
+
 * `/reviews/new`
     * `ReviewForm`
 * `/reviews/:reviewId`
     * `ReviewShow`
 * `/reviews/:reviewId/edit`
     * `ReviewForm`
+* `/reviews/:reviewId/tags/tagId/edit`
+    * `TagForm`
 
