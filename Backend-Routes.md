@@ -6,6 +6,13 @@
 
 ## API Endpoints
 
+### `Businesses`
+
+* `GET /api/businesses` - returns the index of the businesses based on the search
+
+* `GET /api/businesses/:id` - gets the business with the specific id
+
+
 ### `users`
 
 * `GET /api/users` - returns the user information of displayed reviews and for the User Search feature
