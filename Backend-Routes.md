@@ -17,8 +17,6 @@
 
 * `GET /api/users` - returns the user information of displayed reviews and for the User Search feature
 
-* `PATCH /api/users/:id` - edit user's informatioin
-
 * `POST /api/users` - sign up
 
 * `DELETE /api/users/:id` - permanently delete the user
