@@ -19,8 +19,6 @@
 
 * `POST /api/users` - sign up
 
-* `DELETE /api/users/:id` - permanently delete the user
-
 ### `session`
 
 * `POST /api/session` - sign in
