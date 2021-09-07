@@ -19,6 +19,10 @@
 
 * `POST /api/users` - sign up
 
+* `PATCH /api/users/:id` - edit user's information
+
+* `DELETE /api/users/:id` - permanently delete the user
+
 ### `session`
 
 * `POST /api/session` - sign in
