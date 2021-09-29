@@ -37,9 +37,7 @@
 
 * `DELETE /api/reviews/:id` - remove a review
 
-### `tags` (usefuls/funnys/cools, 3 routes seperately but share the same format)
+### `business_hours`
 
-* `POST /api/tags`- tag the review useful/funny/cool
-
-* `DELETE /api/tags/:id` - revoke the tag useful/funny/cool for the review
+* `GET /apibusiness_hours`- gets the all business_hours for a particular business
 
