@@ -8,8 +8,6 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 
 * The default page is different between logged in and logged out users
 * The users can sign up a new account, sign in and sign out as an existing account
-* A demo login is designed to let the user to experience the website as an signed-in use to full access to the site rather than signing up a new account
-* The new users will be asked to provide a bio or photo after signing up
 * The Error messages will show on the page if users give invalid input when signing up or invalid id/password when signing in
 * The users cannot use certain features without logging in (unlimited number of reviews shown, writing reviews, posting photos)
 
@@ -20,24 +18,23 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 
 ## **4. Search (2 days)**
 
-* The users can search for restaurants or other services loctions by their key words in the names or locations
-* The searching suggestions can be shown and the page will go to that location if it is clicked
-* The searching results can be shown in the refreshed page if users click the string in the searching suggestions or press enter
+* The users can search for businesses by their key words in the names or categories
+* The splash page provides four specific categories search under the search bar
 * The searching results can be shown with their received reviews 
 
-## **5. Reviews (2 days)**
+## **5. Review (2 days)**
 
-* The logged in users can write, edit and delete reviews for their services and products
-* The logged in users can post photos with or without their reviews
-* The logged in users can see their recent reviews on their own page
-* The logged in users can view all their reviews
+* The logged in users can write, edit and delete their own reviews
+* The logged in users can rate the business when writing a review, and the rating will be reflected to the overall rating of the business
+* The users can view all their reviews
 
-## **6. Saves and Tags (userfuls/funnys/cools) (1 day)**
+## **6. Google Map (userfuls/funnys/cools) (1 day)**
 
-* The logged in users can save the business to their bookmark
-* The logged in users can be redirected to the business page if they click their saved business in the bookmark
-* The logged in users can thumbs-up those tags by clicking them
-* The logged in users can revoke their thumbs-up by clicking them again
-* The users can view how many thumbs-up for userful/funny/cool in the tag
+* The google map is displayed in both business index and show page
+* The google map shows a pin according to the longitude and latitude of a business
 
-## **7. Production README (0.5 days)**
+## **7. Business Hour (0.5 days)**
+* The business page shows the 7-day business hours of it
+* The business hour shows which is today's business hour and whether it's open or closed according to the current time
+
+## **8. Production README (0.5 days)**
