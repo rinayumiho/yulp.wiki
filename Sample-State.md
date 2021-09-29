@@ -70,28 +70,7 @@
         businessId: 13,
         stars: 1,
       }
-    },
-    usefuls: {
-      1: {
-        id: 1,
-        user_id: 3
-        review_id: 2
-      }, 
-    },
-    funnys: {
-      3: {
-        id: 3,
-        user_id: 1
-        review_id: 1
-      }, 
-    },
-    cools: {
-      2: {
-        id: 4,
-        user_id: 2
-        review_id: 3
-      }, 
-    },
+    }
   },
   ui: {
     loading: true/false,
