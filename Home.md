@@ -1,7 +1,8 @@
 Welcome to the yelp_clone wiki!
 
 ## Design Docs
-<a href="https://yulp-lc.herokuapp.com/#/" target="_blank">Live Demo</a>
+
+[Live Demo](https://yulp-lc.herokuapp.com/#/)
 
 * [MVP List](https://github.com/rinayumiho/yelp_clone/wiki/MVP-List)
 
