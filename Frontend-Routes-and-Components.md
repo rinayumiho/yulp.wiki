@@ -21,6 +21,4 @@ Frontend Routes and Components
     * `ReviewShow`
 * `/reviews/:reviewId/edit`
     * `ReviewForm`
-* `/reviews/:reviewId/tags/tagId/edit`
-    * `TagForm`
 
