@@ -33,7 +33,7 @@ yelp_clone is a project of clone of yelp, which is social networking website and
 * The google map is displayed in both business index and show page
 * The google map shows a pin according to the longitude and latitude of a business
 
-## **7. Business Hour (0.5 days)**
+## **7. Business Hour (1 days)**
 * The business page shows the 7-day business hours of it
 * The business hour shows which is today's business hour and whether it's open or closed according to the current time
 
