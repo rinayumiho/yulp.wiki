@@ -9,6 +9,13 @@
 | website     | string    | not null              |
 | phone       | string    | not null              |
 | address     | string    | not null              |
+| longitude     | float    | not null              |
+| latitude     | float    | not null              |
+| city     | string    | not null              |
+| state     | string    | not null              |
+| price     | integer    | not null              |
+| categories     | string    | not null, indexed              |
+| claimed     | boolean    | not null              |
 | create_at   | datetime  | not null              |
 | update_at   | datetime  | not null              |
 
@@ -47,7 +54,6 @@
 
 
 * `user` has many `reviews`
-* `user` has many `usefuls/funnys/cools`
 
 ## `reviews`
 
@@ -63,32 +69,4 @@
 
 * `review` belongs to a `user`
 * `review` belongs to a `business`
-* `review` has many `usefuls/funnys/cools`
 * `stars` in `[1, 2, 3, 4, 5]`
-
-## `usefuls/funnys/cools` (3 tables seperately but share the same format)
-
-| column name | date type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `review_id`   | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-* `useful/funny/cool` belongs to a `review`
-* `useful/funny/cool` belongs to a `user`
-
-## `saves` (join table)
-
-| column name | date type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`   | integer   | not null, indexed, foreign key |
-| `business_id`   | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-* `save` belongs to a `user`
-* `save` belongs to a `business`
-
